@@ -2,14 +2,14 @@
 
 Use Research Desk to search [Acquiring Minds](https://acquiringminds.co/) interviews from Claude, Codex, or another MCP client. Compare how buyers financed acquisitions, then open the passages behind each figure.
 
-[Connection guide](https://research-desk.seanlawton3.workers.dev/connect) · [MCP Registry entry](https://registry.modelcontextprotocol.io/v0.1/servers/dev.workers.seanlawton3.research-desk%2Fresearch-desk/versions/latest)
+[Connection guide](https://acquiring-minds-mcp.seanlawton3.workers.dev/connect) · [MCP Registry entry](https://registry.modelcontextprotocol.io/v0.1/servers/dev.workers.seanlawton3.research-desk%2Fresearch-desk/versions/latest)
 
 ## Connect
 
 Copy this **server URL** into your app. Research Desk hosts the server, so you can skip cloning the repository or installing dependencies.
 
 ```text
-https://research-desk.seanlawton3.workers.dev/mcp
+https://acquiring-minds-mcp.seanlawton3.workers.dev/mcp
 ```
 
 Choose your app below. When the browser opens, sign in or create a Research Desk account. Check the app name and return address before selecting **Allow read access**.
@@ -29,7 +29,7 @@ In the desktop app, open **Settings → MCP servers → Add server**. Name it `r
 For the Codex CLI, run
 
 ```sh
-codex mcp add research-desk --url https://research-desk.seanlawton3.workers.dev/mcp
+codex mcp add research-desk --url https://acquiring-minds-mcp.seanlawton3.workers.dev/mcp
 ```
 
 If sign-in doesn’t start, run `codex mcp login research-desk`. Check the result with `codex mcp list`.
@@ -37,14 +37,14 @@ If sign-in doesn’t start, run `codex mcp login research-desk`. Check the resul
 ### Claude Code
 
 ```sh
-claude mcp add --transport http --scope user research-desk https://research-desk.seanlawton3.workers.dev/mcp
+claude mcp add --transport http --scope user research-desk https://acquiring-minds-mcp.seanlawton3.workers.dev/mcp
 ```
 
 Open Claude Code, type `/mcp`, select `research-desk`, and authenticate in your browser.
 
 ### Other MCP clients
 
-Add a remote server with **Streamable HTTP**, **OAuth**, and **dynamic client registration**. Paste the server URL above. If your client only supports local commands, you can use the [web app](https://research-desk.seanlawton3.workers.dev/).
+Add a remote server with **Streamable HTTP**, **OAuth**, and **dynamic client registration**. Paste the server URL above. If your client only supports local commands, you can use the [web app](https://acquiring-minds-mcp.seanlawton3.workers.dev/).
 
 ## Try it
 
@@ -70,4 +70,4 @@ Only some interviews have indexed deal terms. Missing amounts stay unknown. The 
 
 The five tools are read-only. They can retrieve archive material and cannot access your Research Desk chats, notes, profile, or deal workspace. Your AI app can process the excerpts it receives. Keep confidential details out of searches.
 
-To revoke access, open [Connected apps](https://research-desk.seanlawton3.workers.dev/connect#connected-apps) while signed in and disconnect the app.
+To revoke access, open [Connected apps](https://acquiring-minds-mcp.seanlawton3.workers.dev/connect#connected-apps) while signed in and disconnect the app.
