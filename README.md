@@ -1,6 +1,6 @@
-# Research Desk MCP
+# Acquiring Minds MCP
 
-Search [Acquiring Minds](https://acquiringminds.co/) interviews from Claude, Codex, or another MCP client. Compare how buyers financed acquisitions, then open the passages behind each figure.
+Use Research Desk to search [Acquiring Minds](https://acquiringminds.co/) interviews from Claude, Codex, or another MCP client. Compare how buyers financed acquisitions, then open the passages behind each figure.
 
 [Connection guide](https://research-desk.seanlawton3.workers.dev/connect) · [MCP Registry entry](https://registry.modelcontextprotocol.io/v0.1/servers/dev.workers.seanlawton3.research-desk%2Fresearch-desk/versions/latest)
 
