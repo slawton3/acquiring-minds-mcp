@@ -12,19 +12,19 @@ Copy this **server URL** into your app. The server is hosted. No local installat
 https://acquiring-minds-mcp.seanlawton3.workers.dev/mcp
 ```
 
-Choose your app below. When the browser opens, sign in or create an account. Check the app name and return address before selecting **Allow read access**.
+**No account, API key, or browser authorization is required.** If prompted for authentication, choose **None**.
 
 ### Claude
 
 1. Open **Settings → Connectors → + Add → Add custom connector**.
 2. Paste the server URL, select **Continue**, and name it `Acquiring Minds MCP`.
-3. Choose **OAuth** and **Automatic registration (DCR)** if prompted. Select **Add**, then **Connect**.
+3. Select **Add**, then **Connect**.
 
 If your workspace manages connectors, an owner may need to add Acquiring Minds MCP first.
 
 ### Codex
 
-In the desktop app, open **Settings → MCP servers → Add server**. Name it `acquiring-minds-mcp`, select **Streamable HTTP**, and paste the server URL. Save, restart, and select **Authenticate**. Use `/mcp` to check the connection.
+In the desktop app, open **Settings → MCP servers → Add server**. Name it `acquiring-minds-mcp`, select **Streamable HTTP**, and paste the server URL. Save and restart Codex. Use `/mcp` to check the connection.
 
 **Codex CLI**
 
@@ -32,7 +32,7 @@ In the desktop app, open **Settings → MCP servers → Add server**. Name it `a
 codex mcp add acquiring-minds-mcp --url https://acquiring-minds-mcp.seanlawton3.workers.dev/mcp
 ```
 
-If sign-in doesn’t start, run `codex mcp login acquiring-minds-mcp`. Check the result with `codex mcp list`.
+Already added this URL? Restart Codex and check `/mcp` for the five tools. Keep only one entry for this URL.
 
 ### Claude Code
 
@@ -40,11 +40,11 @@ If sign-in doesn’t start, run `codex mcp login acquiring-minds-mcp`. Check the
 claude mcp add --transport http --scope user acquiring-minds-mcp https://acquiring-minds-mcp.seanlawton3.workers.dev/mcp
 ```
 
-Open Claude Code, type `/mcp`, select `acquiring-minds-mcp`, and authenticate in your browser.
+Open Claude Code and use `/mcp` to check the connection.
 
 ### Other MCP clients
 
-Add a remote server with **Streamable HTTP**, **OAuth**, and **dynamic client registration**. Paste the server URL above. If your client only supports local commands, you can use the [web app](https://acquiring-minds-mcp.seanlawton3.workers.dev/).
+Add a remote server with **Streamable HTTP**, paste the URL above, and leave credentials blank.
 
 ## Try it
 
@@ -70,4 +70,4 @@ Only some interviews have indexed deal terms. Missing amounts stay unknown. The 
 
 The five tools are read-only. They can retrieve archive material and cannot access your saved chats, notes, profile, or deal workspace. Your AI app can process the excerpts it receives. Keep confidential details out of searches.
 
-To revoke access, open [Connected apps](https://acquiring-minds-mcp.seanlawton3.workers.dev/connect#connected-apps) while signed in and disconnect the app.
+To disconnect, remove the server from your AI app. Saved workspaces in the web app still require sign-in.
